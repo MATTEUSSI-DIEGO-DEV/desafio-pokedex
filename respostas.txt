@@ -1,0 +1,26 @@
+RESPOSTAS DO DESAFIO POKÉDEX
+=============================================
+
+1. Qual Pokémon tem a maior soma total de stats?
+Mewtwo — 680 pontos.
+
+2. Qual tipo tem a maior média de Attack entre os Pokémon da lista?
+Dragon — média de Attack: 133.00.
+
+3. Quantos Pokémon da lista são do tipo Water?
+5 Pokémon.
+
+4. Quais são os 5 Pokémon mais rápidos?
+1. Mewtwo — Speed: 130
+2. Greninja — Speed: 122
+3. Alakazam — Speed: 120
+4. Raichu — Speed: 110
+5. Gengar — Speed: 110
+
+5. Time dos sonhos com os 6 Pokémon de maior soma de stats:
+1. Mewtwo — Total de stats: 680
+2. Dragonite — Total de stats: 600
+3. Tyranitar — Total de stats: 600
+4. Salamence — Total de stats: 600
+5. Metagross — Total de stats: 600
+6. Garchomp — Total de stats: 600
